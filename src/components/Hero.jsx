@@ -64,6 +64,7 @@ const Hero = () => {
               src={mon_profil}
               alt="profile"
               className="w-full h-full object-cover"
+             
             />
           </div>
         </div>

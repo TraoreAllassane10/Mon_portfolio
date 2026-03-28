@@ -78,12 +78,12 @@ const Projets = ({ PROJECTS }) => {
                   >
                     <GithubIcon /> Voir le code
                   </a>
-                  <a
+                  {/* <a
                     href="#"
                     className="flex items-center gap-1.5 text-[11px] font-bold tracking-widest uppercase text-[#00e5c8] hover:opacity-60 transition-opacity"
                   >
                     <ExternalLinkIcon /> Voir le projet
-                  </a>
+                  </a> */}
                 </div>
               </div>
             </div>
